@@ -6,4 +6,4 @@ Neural networks tend to learn smooth, low-frequency structure before fine detail
 
 In the 1D experiment, high-frequency error was still about 153 times larger than low-frequency error after 70,000 epochs. On a 64 x 64 image, a network with Fourier features brought the error in all three frequency bands close to zero within 250 training steps.
 
-The full dissertation is in `Controlling_Spectral_Bias.pdf`. The experiment code is not included.
+The full dissertation is in `Controlling Spectral Bias.pdf`. The experiment code is not included.
